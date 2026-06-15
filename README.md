@@ -156,6 +156,8 @@ Bhupendra Tripathi
 
 Aspiring Data Analyst | Power BI Developer | Graduate Engineer Trainee (GET)
 
-LinkedIn: (Add LinkedIn Profile Link)
+LinkedIn: (www.linkedin.com/in/bhupendra-tripathi-38959a23b
 
-GitHub: (Add GitHub Profile Link)
+)
+
+GitHub: (https://github.com/bhupendratripathii)
